@@ -5,11 +5,11 @@
 ## Informations générales
 - **Nom du collectif :** iad Gotham Team (5 conseillers immobiliers indépendants iad France, agents commerciaux EI)
 - **Lieu de réunion & ateliers :** 787 rue Marius Petipa, 34080 Montpellier
-- **Site officiel :** https://iad-visite3d-lmalet.github.io/iad-gotham-team-montpellier/
+- **Site officiel :** https://iadgothamteam.fr/
 - **Pages principales :**
-  - Accueil & Collectif : https://iad-visite3d-lmalet.github.io/iad-gotham-team-montpellier/
-  - Pôle Immobilier Commercial & Cession de Commerces (B2B) : https://iad-visite3d-lmalet.github.io/iad-gotham-team-montpellier/immobilier-pro-montpellier.html
-  - Rejoindre iad à Montpellier (Parcours d'intégration & Recrutement) : https://iad-visite3d-lmalet.github.io/iad-gotham-team-montpellier/rejoindre-iad-montpellier.html
+  - Accueil & Collectif : https://iadgothamteam.fr/
+  - Pôle Immobilier Commercial & Cession de Commerces (B2B) : https://iadgothamteam.fr/immobilier-pro-montpellier.html
+  - Rejoindre iad à Montpellier (Parcours d'intégration & Recrutement) : https://iadgothamteam.fr/rejoindre-iad-montpellier.html
 
 ## Les 5 conseillers de la iad Gotham Team
 - **Avis Immodvisor du collectif :** 196 avis clients, note moyenne pondérée 4,9/5 (source : fiches iadfrance.fr des conseillers).

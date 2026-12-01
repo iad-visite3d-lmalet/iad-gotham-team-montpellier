@@ -31,4 +31,4 @@ Allow: /
 User-agent: Applebot-Extended
 Allow: /
 
-Sitemap: https://iad-visite3d-lmalet.github.io/iad-gotham-team-montpellier/sitemap.xml
+Sitemap: https://iadgothamteam.fr/sitemap.xml
