@@ -26,7 +26,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,400;0,500;0,600;0,700;0,800;0,900;1,700;1,800&display=swap" rel="stylesheet">
-  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@24,400,0,0&icon_names=analytics,arrow_forward,business_center,calendar_month,call,check_circle,close,content_copy,event,expand_more,forum,groups,handshake,home_work,hub,location_on,lock,mail,meeting_room,menu,open_in_new,person,progress_activity,reviews,rocket_launch,school,send,storefront,sync_alt,verified,work&display=block" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@24,400,0,0&icon_names=analytics,arrow_forward,business_center,calendar_month,call,check_circle,close,content_copy,event,expand_more,forum,groups,handshake,home_work,hub,location_on,lock,mail,meeting_room,menu,open_in_new,person,progress_activity,public,reviews,rocket_launch,savings,school,send,storefront,sync_alt,verified,work&display=block" rel="stylesheet">
 
   <!-- Tailwind CSS CDN & Configuration Charte Officielle iad 2025 -->
   <!-- Feuille de style compilée (Tailwind 3.4, sans JavaScript) -->
@@ -354,6 +354,7 @@
               Vous souhaitez devenir conseiller immobilier indépendant ou réussir votre reconversion dans l'immobilier à Montpellier&nbsp;? Intégrez un collectif de 5&nbsp;conseillers indépendants <strong>iad</strong> actifs sur le terrain, avec un coaching de proximité, une formation structurée et des spécialités complémentaires.
             </p>
             <p class="text-sm text-iad-charcoal">Vous découvrez le métier&nbsp;? Lisez d'abord notre <a href="devenir-conseiller-immobilier-montpellier.html" class="font-bold text-iad-900 underline">guide pour travailler dans l'immobilier à Montpellier</a> (statuts, démarches, formation, marché).</p>
+            <p class="text-sm text-iad-charcoal">Vous êtes déjà professionnel de l'immobilier et travaillez en équipe&nbsp;? Découvrez comment <a href="rejoindre-iad-en-equipe-montpellier.html" class="font-bold text-iad-900 underline">rejoindre iad avec votre équipe</a> grâce au Team Integration Program.</p>
 
             <!-- CTA Gélules inclinées à 5° (Charte iad 2025, texte noir sur Corail/Bleu pour W3C > 4.5) -->
             <div class="flex flex-wrap items-center gap-5 pt-3">
@@ -953,6 +954,7 @@
                 <label for="rec-sujet" class="block text-xs font-bold text-black uppercase tracking-wide mb-1.5">Votre projet *</label>
                 <select id="rec-sujet" required class="w-full rounded-xl border border-iad-coldbeige bg-white px-4 py-3 text-sm text-black focus:border-iad-blue focus:outline-none focus:ring-2 focus:ring-iad-blue/30">
                   <option value="Rejoindre iad à Montpellier (recrutement / reconversion)">Devenir conseiller iad (recrutement / reconversion)</option>
+                  <option value="Rejoindre iad avec mon équipe (professionnels de l'immobilier – TIP)">Rejoindre iad avec mon équipe (professionnels de l'immobilier)</option>
                   <option value="Découvrir Propertips (apporteur d'affaires)">Découvrir Propertips (apporteur d'affaires)</option>
                   <option value="Autre question">Autre question</option>
                 </select>
@@ -1044,6 +1046,7 @@
           <a href="#equipe-parrains" class="hover:text-iad-blue transition-colors">Les 5&nbsp;conseillers</a>
           <a href="#faq-recrutement" class="hover:text-iad-blue transition-colors">FAQ Recrutement</a>
           <a href="devenir-conseiller-immobilier-montpellier.html" class="hover:text-iad-blue transition-colors">Travailler dans l'immobilier</a>
+          <a href="rejoindre-iad-en-equipe-montpellier.html" class="hover:text-iad-blue transition-colors">Rejoindre iad en équipe</a>
           <a href="mentions-legales.html" class="hover:text-iad-blue transition-colors">Mentions légales</a>
         </nav>
       </div>
@@ -1067,6 +1070,11 @@
         document.getElementById('rec-sujet').value = link.dataset.sujet;
       });
     });
+    // Pré-sélection depuis une autre page (ex. ?sujet=equipe)
+    if (new URLSearchParams(location.search).get('sujet') === 'equipe') {
+      const sel = document.getElementById('rec-sujet');
+      if (sel) sel.value = "Rejoindre iad avec mon équipe (professionnels de l'immobilier – TIP)";
+    }
 
     // Envoi direct via FormSubmit (Laurent destinataire, Sarah en copie)
     const recForm = document.getElementById('recrutement-form');
