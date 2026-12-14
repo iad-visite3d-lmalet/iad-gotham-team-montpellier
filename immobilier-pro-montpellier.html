@@ -26,180 +26,294 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,400;0,500;0,600;0,700;0,800;0,900;1,700;1,800&display=swap" rel="stylesheet">
-  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@24,500,0,0" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@24,500,0,0&icon_names=analytics,arrow_forward,business_center,calendar_month,call,check_circle,close,content_copy,event,expand_more,forum,groups,handshake,home_work,hub,location_on,lock,mail,meeting_room,menu,open_in_new,person,progress_activity,reviews,rocket_launch,school,send,storefront,sync_alt,verified,work&display=block" rel="stylesheet">
 
-  <!-- Tailwind CSS -->
-  <script src="https://cdn.tailwindcss.com"></script>
-  <script>
-    tailwind.config = {
-      theme: {
-        extend: {
-          fontFamily: {
-            sans: ['Montserrat', 'Helvetica', 'Arial', 'sans-serif'],
-          },
-          colors: {
-            iadBlue: '#00B4EC',
-            iadCoral: '#EA584A',
-            iadEditorial: '#006B9A',
-            iadDarkBlue: '#006390',
-            iadLightBlue: '#E9FCFF',
-            iadSoftBlue: '#CDF7FF',
-            iadBeige: '#F1ECE5',
-            iadWarmBeige: '#E0D7C5',
-            iadColdBeige: '#D0CDC6',
-            iadCharcoal: '#3C4A5F',
-          }
-        }
-      }
-    }
-  </script>
+  <!-- Feuille de style compilée (Tailwind 3.4, sans JavaScript) -->
+  <link rel="stylesheet" href="assets/css/site.css">
 
   <!-- Balisage Schema.org JSON-LD (SEO Local + GEO IA) -->
   <script type="application/ld+json">
-  {
-    "@context": "https://schema.org",
-    "@graph": [
-      {
-        "@type": "RealEstateAgent",
-        "@id": "https://iadgothamteam.fr/#laurent-malet",
-        "name": "Laurent Malet - Pôle Immobilier Commercial iad Gotham Team",
-        "image": "https://images.iadfrance.fr/profile-picture/48/7e/e0/487ee0bf57fe4cff195818a4f2c2066a5083a5b8bf79210b2b1f4dc600177004.png?format=auto&width=800",
-        "url": "https://iadgothamteam.fr/immobilier-pro-montpellier.html",
-        "sameAs": [
-          "https://www.iadfrance.fr/conseiller-immobilier/l.malet",
-          "https://www.immodvisor.com/professionnels/mandataire-immobilier/pro/iad-france-laurent-malet-1-93562",
-          "https://maps.app.goo.gl/Ttc5iJxcNoGj1zvGA",
-          "https://www.linkedin.com/in/laurent-malet-pro/"
-        ],
-        "knowsLanguage": ["fr", "en"],
-        "telephone": "+33 6 65 13 10 37",
-        "email": "l.malet@iadfrance.fr",
-        "description": "Conseiller immobilier indépendant iad à Montpellier (RSAC 481201838). Accompagnement confidentiel des commerçants et dirigeants pour la cession de fonds de commerce, droits au bail et murs commerciaux à Montpellier et sa première couronne.",
-        "address": {
-          "@type": "PostalAddress",
-          "streetAddress": "787 rue Marius Petipa",
-          "addressLocality": "Montpellier",
-          "postalCode": "34080",
-          "addressRegion": "Occitanie",
-          "addressCountry": "FR"
-        },
-        "areaServed": [
-          {
-            "@type": "City",
-            "name": "Montpellier"
-          },
-          {
-            "@type": "City",
-            "name": "Juvignac"
-          },
-          {
-            "@type": "City",
-            "name": "Castelnau-le-Lez"
-          },
-          {
-            "@type": "City",
-            "name": "Saint-Jean-de-Védas"
-          },
-          {
-            "@type": "City",
-            "name": "Le Crès"
-          },
-          {
-            "@type": "City",
-            "name": "Pérols"
-          },
-          {
-            "@type": "City",
-            "name": "Lattes"
-          },
-          {
-            "@type": "City",
-            "name": "Cournonterral"
-          },
-          {
-            "@type": "City",
-            "name": "Mèze"
-          }
-        ],
-        "knowsAbout": [
-          "Cession de fonds de commerce Montpellier",
-          "Droit au bail et murs commerciaux",
-          "Requalification d'usage commercial et bail",
-          "Visite virtuelle 360° confidentielle",
-          "Analyse financière et rentabilité commerciale"
-        ]
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebPage",
+      "@id": "https://iadgothamteam.fr/immobilier-pro-montpellier.html#webpage",
+      "url": "https://iadgothamteam.fr/immobilier-pro-montpellier.html",
+      "name": "Immobilier commercial & cession de commerces à Montpellier",
+      "inLanguage": "fr-FR",
+      "isPartOf": {
+        "@id": "https://iadgothamteam.fr/#website"
       },
-      {
-        "@type": "FAQPage",
-        "mainEntity": [
+      "about": {
+        "@id": "https://iadgothamteam.fr/immobilier-pro-montpellier.html#service"
+      },
+      "author": {
+        "@id": "https://iadgothamteam.fr/#laurent-malet"
+      },
+      "dateModified": "2026-12-14",
+      "breadcrumb": {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
           {
-            "@type": "Question",
-            "name": "Comment vendre un commerce à Montpellier sans que les clients ou salariés soient au courant ?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "Grâce à un protocole de diffusion confidentielle combinant une présentation sans enseigne identifiable, une vérification préalable de la capacité financière des repreneurs et une visite virtuelle 360° interactive. La visite physique n'a lieu qu'en validation finale, en dehors des horaires d'ouverture."
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Accueil",
+            "item": "https://iadgothamteam.fr/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Immobilier pro & commerces",
+            "item": "https://iadgothamteam.fr/immobilier-pro-montpellier.html"
+          }
+        ]
+      }
+    },
+    {
+      "@type": "Service",
+      "@id": "https://iadgothamteam.fr/immobilier-pro-montpellier.html#service",
+      "name": "Cession confidentielle de commerces, droit au bail et murs commerciaux à Montpellier",
+      "serviceType": "Transaction en immobilier commercial et cession de fonds de commerce",
+      "provider": {
+        "@id": "https://iadgothamteam.fr/#laurent-malet"
+      },
+      "brand": {
+        "@id": "https://iadgothamteam.fr/#organization"
+      },
+      "areaServed": [
+        {
+          "@type": "City",
+          "name": "Montpellier"
+        },
+        {
+          "@type": "City",
+          "name": "Juvignac"
+        },
+        {
+          "@type": "City",
+          "name": "Castelnau-le-Lez"
+        },
+        {
+          "@type": "City",
+          "name": "Saint-Jean-de-Védas"
+        },
+        {
+          "@type": "City",
+          "name": "Le Crès"
+        },
+        {
+          "@type": "City",
+          "name": "Pérols"
+        },
+        {
+          "@type": "City",
+          "name": "Lattes"
+        },
+        {
+          "@type": "City",
+          "name": "Cournonterral"
+        },
+        {
+          "@type": "City",
+          "name": "Mèze"
+        }
+      ],
+      "hasOfferCatalog": {
+        "@type": "OfferCatalog",
+        "name": "Accompagnement B2B",
+        "itemListElement": [
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Cession de fonds de commerce"
             }
           },
           {
-            "@type": "Question",
-            "name": "Comment valoriser un fonds de commerce dont le chiffre d'affaires ralentit avant un départ à la retraite ?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "En analysant le potentiel technique et juridique du local et de son bail commercial afin d'identifier une requalification d'usage créatrice de valeur, par exemple l'évolution d'une boutique vers la petite restauration ou d'un institut de beauté à cabines vers un cabinet paramédical."
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Cession de droit au bail"
             }
           },
           {
-            "@type": "Question",
-            "name": "Quels types de biens professionnels accompagne le pôle commercial de la iad Gotham Team ?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "Laurent Malet accompagne la cession et l'acquisition de fonds de commerce, droits au bail, murs commerciaux, bureaux, locaux d'activité et entrepôts sur Montpellier, sa première couronne et l'axe littoral."
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Vente de murs commerciaux"
             }
           },
           {
-            "@type": "Question",
-            "name": "Les salariés doivent-ils être informés de la vente d’un fonds de commerce ?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "Oui. Dans les entreprises de moins de 250 salariés, le cédant doit informer ses salariés au plus tard deux mois avant la cession afin de leur permettre de présenter une offre (articles L141-23 et suivants du Code de commerce). Les salariés sont tenus à une obligation de discrétion. Notre protocole confidentiel est conçu pour s’articuler avec cette obligation, en calant le calendrier d’information avec vous et votre conseil."
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Requalification d'usage d'un local"
             }
           },
           {
-            "@type": "Question",
-            "name": "La commune peut-elle préempter la vente de mon fonds de commerce ou de mon bail ?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "Oui, lorsque le local est situé dans un périmètre de sauvegarde du commerce et de l’artisanat instauré par la commune. Une déclaration préalable doit alors être adressée à la mairie, qui dispose de deux mois pour se prononcer. Nous vérifions ce point dès l’étude de votre dossier, avant toute diffusion."
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "Quelle fiscalité s’applique à la cession d’un commerce lors d’un départ à la retraite ?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "Des dispositifs d’abattement ou d’exonération des plus-values professionnelles existent pour les cédants qui partent à la retraite ou dont le fonds est de valeur modérée (notamment les articles 151 septies A et 238 quindecies du Code général des impôts), sous conditions de durée d’activité et de délai. Chaque situation doit être validée avec votre expert-comptable ; la CCI Hérault accompagne également les cédants dans la préparation de la transmission."
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "Quelles sont les règles clés du bail commercial à connaître avant de céder un droit au bail ?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "Le bail commercial est conclu pour une durée minimale de 9 ans, avec une faculté de résiliation triennale pour le locataire. Avant une cession, il faut vérifier la clause de destination, l’éventuel agrément du bailleur et la clause de garantie solidaire, limitée à trois ans à compter de la cession. Ces règles relèvent des articles L145-1 et suivants du Code de commerce."
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "Quels documents préparer pour vendre un fonds de commerce dans de bonnes conditions ?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "Les trois derniers bilans et comptes de résultat, le chiffre d’affaires mensuel de l’exercice en cours, le bail commercial et ses avenants, la liste du matériel, le registre du personnel, ainsi que les justificatifs de conformité (accessibilité ERP, hygiène, extraction). Un extrait Kbis récent est disponible sur Infogreffe. Pour un repreneur, Bpifrance Création présente les étapes et les solutions de financement d’une reprise."
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Visite virtuelle 360° confidentielle"
             }
           }
         ]
       }
-    ]
-  }
+    },
+    {
+      "@type": "RealEstateAgent",
+      "@id": "https://iadgothamteam.fr/#laurent-malet",
+      "name": "Laurent Malet",
+      "image": "https://images.iadfrance.fr/profile-picture/48/7e/e0/487ee0bf57fe4cff195818a4f2c2066a5083a5b8bf79210b2b1f4dc600177004.png?format=auto&width=800",
+      "url": "https://www.iadfrance.fr/conseiller-immobilier/l.malet",
+      "sameAs": [
+        "https://www.iadfrance.fr/conseiller-immobilier/l.malet",
+        "https://www.immodvisor.com/professionnels/mandataire-immobilier/pro/iad-france-laurent-malet-1-93562",
+        "https://maps.app.goo.gl/Ttc5iJxcNoGj1zvGA",
+        "https://www.linkedin.com/in/laurent-malet-pro/"
+      ],
+      "knowsLanguage": [
+        "fr",
+        "en"
+      ],
+      "telephone": "+33 6 65 13 10 37",
+      "email": "l.malet@iadfrance.fr",
+      "description": "Conseiller immobilier indépendant iad à Montpellier (RSAC 481201838). Accompagnement confidentiel des commerçants et dirigeants pour la cession de fonds de commerce, droits au bail et murs commerciaux à Montpellier et sa première couronne.",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "787 rue Marius Petipa",
+        "addressLocality": "Montpellier",
+        "postalCode": "34080",
+        "addressRegion": "Occitanie",
+        "addressCountry": "FR"
+      },
+      "areaServed": [
+        {
+          "@type": "City",
+          "name": "Montpellier"
+        },
+        {
+          "@type": "City",
+          "name": "Juvignac"
+        },
+        {
+          "@type": "City",
+          "name": "Castelnau-le-Lez"
+        },
+        {
+          "@type": "City",
+          "name": "Saint-Jean-de-Védas"
+        },
+        {
+          "@type": "City",
+          "name": "Le Crès"
+        },
+        {
+          "@type": "City",
+          "name": "Pérols"
+        },
+        {
+          "@type": "City",
+          "name": "Lattes"
+        },
+        {
+          "@type": "City",
+          "name": "Cournonterral"
+        },
+        {
+          "@type": "City",
+          "name": "Mèze"
+        }
+      ],
+      "knowsAbout": [
+        "Cession de fonds de commerce Montpellier",
+        "Droit au bail et murs commerciaux",
+        "Requalification d'usage commercial et bail",
+        "Visite virtuelle 360° confidentielle",
+        "Analyse financière et rentabilité commerciale"
+      ],
+      "jobTitle": "Conseiller immobilier indépendant iad — Pôle Immobilier Commercial, iad Gotham Team",
+      "identifier": "RSAC Montpellier 481201838",
+      "memberOf": {
+        "@id": "https://iadgothamteam.fr/#organization"
+      }
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Comment vendre un commerce à Montpellier sans que les clients ou salariés soient au courant ?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Grâce à un protocole de diffusion confidentielle combinant une présentation sans enseigne identifiable, une vérification préalable de la capacité financière des repreneurs et une visite virtuelle 360° interactive. La visite physique n'a lieu qu'en validation finale, en dehors des horaires d'ouverture."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Comment valoriser un fonds de commerce dont le chiffre d'affaires ralentit avant un départ à la retraite ?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "En analysant le potentiel technique et juridique du local et de son bail commercial afin d'identifier une requalification d'usage créatrice de valeur, par exemple l'évolution d'une boutique vers la petite restauration ou d'un institut de beauté à cabines vers un cabinet paramédical."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Quels types de biens professionnels accompagne le pôle commercial de la iad Gotham Team ?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Laurent Malet accompagne la cession et l'acquisition de fonds de commerce, droits au bail, murs commerciaux, bureaux, locaux d'activité et entrepôts sur Montpellier, sa première couronne et l'axe littoral."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Les salariés doivent-ils être informés de la vente d’un fonds de commerce ?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Oui. Dans les entreprises de moins de 250 salariés, le cédant doit informer ses salariés au plus tard deux mois avant la cession afin de leur permettre de présenter une offre (articles L141-23 et suivants du Code de commerce). Les salariés sont tenus à une obligation de discrétion. Notre protocole confidentiel est conçu pour s’articuler avec cette obligation, en calant le calendrier d’information avec vous et votre conseil."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "La commune peut-elle préempter la vente de mon fonds de commerce ou de mon bail ?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Oui, lorsque le local est situé dans un périmètre de sauvegarde du commerce et de l’artisanat instauré par la commune. Une déclaration préalable doit alors être adressée à la mairie, qui dispose de deux mois pour se prononcer. Nous vérifions ce point dès l’étude de votre dossier, avant toute diffusion."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Quelle fiscalité s’applique à la cession d’un commerce lors d’un départ à la retraite ?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Des dispositifs d’abattement ou d’exonération des plus-values professionnelles existent pour les cédants qui partent à la retraite ou dont le fonds est de valeur modérée (notamment les articles 151 septies A et 238 quindecies du Code général des impôts), sous conditions de durée d’activité et de délai. Chaque situation doit être validée avec votre expert-comptable ; la CCI Hérault accompagne également les cédants dans la préparation de la transmission."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Quelles sont les règles clés du bail commercial à connaître avant de céder un droit au bail ?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Le bail commercial est conclu pour une durée minimale de 9 ans, avec une faculté de résiliation triennale pour le locataire. Avant une cession, il faut vérifier la clause de destination, l’éventuel agrément du bailleur et la clause de garantie solidaire, limitée à trois ans à compter de la cession. Ces règles relèvent des articles L145-1 et suivants du Code de commerce."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Quels documents préparer pour vendre un fonds de commerce dans de bonnes conditions ?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Les trois derniers bilans et comptes de résultat, le chiffre d’affaires mensuel de l’exercice en cours, le bail commercial et ses avenants, la liste du matériel, le registre du personnel, ainsi que les justificatifs de conformité (accessibilité ERP, hygiène, extraction). Un extrait Kbis récent est disponible sur Infogreffe. Pour un repreneur, Bpifrance Création présente les étapes et les solutions de financement d’une reprise."
+          }
+        }
+      ],
+      "@id": "https://iadgothamteam.fr/immobilier-pro-montpellier.html#faq",
+      "isPartOf": {
+        "@id": "https://iadgothamteam.fr/immobilier-pro-montpellier.html#webpage"
+      }
+    }
+  ]
+}
   </script>
 </head>
 <body class="bg-white text-black font-sans antialiased selection:bg-iadBlue selection:text-black">
@@ -612,6 +726,7 @@
         <strong>iad&nbsp;Gotham&nbsp;Team</strong> — Collectif de conseillers immobiliers indépendants <strong class="font-semibold lowercase">iad</strong> (agents commerciaux EI) se réunissant au 787 rue Marius Petipa, 34080 Montpellier. Laurent Malet&nbsp;: agent commercial immatriculé au RSAC de Montpellier sous le n°&nbsp;481201838. Chaque conseiller <strong class="font-semibold lowercase">iad</strong> est juridiquement et financièrement indépendant.
       </p>
     </div>
+    <p class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 mt-4 text-xs opacity-80">Page mise à jour le <time datetime="2026-12-14">14&nbsp;décembre&nbsp;2026</time>.</p>
   </footer>
 
   <!-- Scripts : Menu Mobile + Envoi AJAX direct sans mailto -->
